@@ -9,6 +9,6 @@ def post_page(request):
 
     return render(
         request=request,
-        template_name="post_page.html",
+        template_name="home_page.html",
         context={"posts": posts}
     )
